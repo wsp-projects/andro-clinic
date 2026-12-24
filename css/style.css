@@ -1,0 +1,45 @@
+@import 'fonts.css';
+
+.theme-darkbg { background-color: #3c3c3c; }
+.lpheader { background: url('../images/lp-header-bg.jpg') repeat-y; background-size: contain; padding:10px 0; }
+.lplogo { margin:auto; display: block; width: 200px; }
+.landing-banner { background: url('../images/banner.jpg') center; background-repeat: no-repeat; background-size: cover; }
+.lpbanner-hding { font-size: 46px; line-height: 60px; color: #000; font-family: 'latoheavy';  padding:100px 0px 0; margin-bottom: 0;}
+.lpbanner-prgh { font-size: 22px; line-height: 30px; color:#000; font-family: 'latolight';  padding:30px 0 0;  }
+.lpbanner-btn { background-color: #28bffa; margin:50px 0 80px; display: table; color:#fff; font-size: 22px; font-family: 'latobold'; padding: 11px 32px; border-radius: 6px; -webkit-border-radius: 6px; -moz-border-radius: 6px; -o-border-radius: 6px;  }
+.lpbanner-btn:hover { background-color: #2398c6; color:#fff; text-decoration: none; }
+.lpservie-pading { padding:60px 0; }
+.lpwrap-mrgn { margin: 70px 0; }
+.lpwrap-topmrgn { margin-top:70px; }
+.lpservice-title { font-size: 24px; color:#010101; line-height: 30px; font-family: 'latobold'; padding-top: 40px; margin:0; }
+.lpservice-prgh { font-size: 18px; color:#010101; line-height: 28px; padding-top: 22px; margin: 0;}
+.wrap-hding {font-size: 36px; color:#000; font-family: 'latoheavy'; padding-bottom: 0px; padding-top: 40px;}
+.wrap-prgh {font-size: 18px; color:#000; line-height: 28px; font-family: 'latoregular'; }
+
+/* Testimonial */
+.testimonial-prgh { font-size: 16px; color:#fff; line-height: 28px; font-family: 'latoregular'; text-align: center; padding-bottom: 25px; }
+.testimonaial-detail {font-size: 22px; color:#2398c6; line-height: 30px; font-family: 'latomedium'; text-align: center; margin:0;}
+.owl-theme .owl-dots .owl-dot.active span, .owl-theme .owl-dots .owl-dot:hover span { background-color: #2398c6 !important; }
+.owl-dots button:focus { border:none !important; outline: none !important; }
+
+.teambg { background-color: #f9f9f9; }
+.teamimg {  margin:20px auto ; display: block; width: 50%; }
+
+
+.lpfooter-pading { padding:50px 0; }
+.copyright { font-size: 14px; color:#ece8e8; font-family: 'latolight'; margin-bottom: 0; line-height: 18px; margin-bottom: 0; }
+
+.posrel { position: relative; }
+
+@media only screen and (max-width: 767px) {
+	.lpbanner-hding { font-size: 28px; line-height: 36px; padding: 60px 0px 0;  }
+	.lpbanner-prgh  { font-size: 20px; }
+	.lpservie-pading { padding:20px 0 30px; }
+	.lpfooter-pading { padding:20px 0 30px; }
+	.lpservice-title { font-size: 20px; padding-top: 20px }
+	.lpservice-prgh { font-size: 16px; padding-top: 15px; }
+	.wrap-hding { font-size: 24px; padding-bottom: 20px; }
+	.copyright { text-align: center; }
+	
+}
+
